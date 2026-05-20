@@ -1,0 +1,65 @@
+/* "Explain PR" button — purple gradient pill that stands out from GitHub's
+   own tabs. Uses its own typography (does not inherit from the nav) so it
+   looks identical on both the modern UnderlineNav and the legacy tabnav. */
+.prx-explain-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: linear-gradient(135deg, #6e40c9, #8957e5);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 500;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  line-height: 1;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 5px;
+  box-shadow: 0 1px 3px rgba(110, 64, 201, 0.3);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-decoration: none;
+}
+
+.prx-explain-btn:hover {
+  background: linear-gradient(135deg, #5a32a3, #7645c7);
+  transform: translateY(-1px);
+  box-shadow: 0 2px 6px rgba(110, 64, 201, 0.4);
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.prx-explain-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 1px 2px rgba(110, 64, 201, 0.3);
+}
+
+.prx-explain-btn:disabled {
+  opacity: 0.6;
+  cursor: wait;
+  transform: none;
+  box-shadow: 0 1px 3px rgba(110, 64, 201, 0.3);
+}
+
+.prx-explain-btn:focus-visible {
+  outline: 2px solid #8957e5;
+  outline-offset: 2px;
+}
+
+.prx-explain-icon {
+  flex-shrink: 0;
+  display: block;
+}
+
+.prx-explain-label {
+  white-space: nowrap;
+}
+
+/* Wrapper <li> used when the button sits inside GitHub's UnderlineNav.
+   Just provides vertical alignment alongside the other tab items. */
+.prx-explain-li {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 6px;
+  list-style: none;
+}
